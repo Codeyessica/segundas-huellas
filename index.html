@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="author" content="Yessica Ramos Louriana">
+<meta name="description" content="Web de adopción de animales">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Página de adopciones de mascotas </title>
+<style>
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #8E5F47;
+  padding: 12px 24px;
+}
+.menu{
+display:flex;
+justify-content: space-between;
+align-items: center;
+background-color: #8E5F47;
+padding:20px;
+gap: 24px;
+}
+.menu a{
+color: white;
+text-decoration: none;
+padding: 6px 10px;
+}
+.logo-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: #F4EFD7;
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+.logo-link img {
+  height: 55px; 
+  width: auto;
+  border-radius: 50%;  /*Recorta en círculo */
+}
+h1, h2, h3 {
+      font-family: 'Fredoka', sans-serif;
+      color: #8E5F47;
+    }
+	.boton {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.9rem 1.6rem;
+  background-color: #B4B156;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 999px;
+  box-shadow: 0 4px 12px rgba(201, 111, 74, 0.35);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.boton:hover {
+  background-color: #7C9DB2;
+  transform: translateY(-2px);
+}
+
+
+</style>
+</head>
+<body>
+<header class="header">
+<a href="#inicio" class="logo-link">
+<img src="C:\Users\yessi\Downloads\Segundas huellas.png" alt="logo_segundas_huellas">
+<span>Segundas Huellas</span>
+</a>
+<nav class="menu">
+<a href="#inicio">Inicio</a>
+<a href="#animales">Animales</a>
+<a href="#como-adoptar">Cómo adoptar</a>
+<a href="#contacto">Contacto</a>
+</nav>
+</header>
+
+<main>
+<section id="inicio">
+<h1 style="text-align: center">Adopta un compañero para toda la vida</h1>
+<p><strong>Cada animal merece una segunda oportunidad</strong></p><p>
+Somos una protectora ficticia de Málaga que rescata, cuida y busca hogar para perros y gatos abandonados. Tu próximo compañero puede estar aquí</p>
+<a class="boton"href="#animales">Conoce a nuestros animales</a>
+</section>
+
+<section id="animales">
+<h2>Animales en adopción</h2>
+<article>
+  <img src=""
+  alt="Luna, perra marrón de tamaño mediano mirando a la cámara">
+  <h3>Luna</h3>
+  <p>Perra cariñosa y tranquila. Le encanta pasear y dormir cerca de su familia.</p>
+  <ul>
+    <li><strong>Edad:</strong> 2 años</li>
+    <li><strong>Tamaño:</strong> mediano</li>
+    <li><strong>Carácter:</strong> cariñosa y tranquila</li>
+    <li><strong>Estado:</strong> en adopción</li>
+  </ul>
+  <a href="#contacto">Quiero conocer a Luna</a>
+</article>
+
+  <article>
+    <img src="C:\Users\yessi\Downloads\OIP.webp" alt="Simba, gato naranja jugando con una pelota">
+    <h3>Simba</h3>
+    <p>Gato juguetón y curioso. Siempre está explorando y buscando algo nuevo que mirar.</p>
+    <ul>
+      <li><strong>Edad:</strong> 1 año</li>
+      <li><strong>Tamaño:</strong> pequeño</li>
+      <li><strong>Carácter:</strong> juguetón y curioso</li>
+      <li><strong>Estado:</strong> en adopción</li>
+    </ul>
+    <a href="#contacto">Quiero conocer a Simba</a>
+  </article>
+
+  <article>
+    <img src="img/nala.jpg" alt="Nala, perra de pelaje claro tumbada en la hierba">
+    <h3>Nala</h3>
+    <p>Al principio es tímida, pero cuando coge confianza es muy fiel y pegajosa.</p>
+    <ul>
+      <li><strong>Edad:</strong> 4 años</li>
+      <li><strong>Tamaño:</strong> mediano</li>
+      <li><strong>Carácter:</strong> tímida y fiel</li>
+      <li><strong>Estado:</strong> en adopción</li>
+    </ul>
+    <a href="#contacto">Quiero conocer a Nala</a>
+  </article>
+
+  <article>
+    <img src="img/milo.jpg" alt="Milo, gatito gris mirando a la cámara">
+    <h3>Milo</h3>
+    <p>Gatito sociable que se lleva bien con otros gatos y adora que le hagan caso.</p>
+    <ul>
+      <li><strong>Edad:</strong> 6 meses</li>
+      <li><strong>Tamaño:</strong> pequeño</li>
+      <li><strong>Carácter:</strong> sociable y cariñoso</li>
+      <li><strong>Estado:</strong> en adopción</li>
+    </ul>
+    <a href="#contacto">Quiero conocer a Milo</a>
+  </article>
+
+  <article>
+    <img src="img/rocky.jpg" alt="Rocky, perro grande corriendo por el campo">
+    <h3>Rocky</h3>
+    <p>Perro activo y alegre, ideal para una familia que disfrute de paseos largos y deporte.</p>
+    <ul>
+      <li><strong>Edad:</strong> 5 años</li>
+      <li><strong>Tamaño:</strong> grande</li>
+      <li><strong>Carácter:</strong> activo y alegre</li>
+      <li><strong>Estado:</strong> reservado</li>
+    </ul>
+    <a href="#contacto">Preguntar por Rocky</a>
+  </article>
+
+  <article>
+    <img src="img/kira.jpg" alt="Kira, gata atigrada durmiendo en una manta">
+    <h3>Kira</h3>
+    <p>Gata independiente y dormilona. Perfecta para un hogar tranquilo.</p>
+    <ul>
+      <li><strong>Edad:</strong> 3 años</li>
+      <li><strong>Tamaño:</strong> pequeño</li>
+      <li><strong>Carácter:</strong> independiente y tranquila</li>
+      <li><strong>Estado:</strong> en adopción</li>
+    </ul>
+    <a href="#contacto">Quiero conocer a Kira</a>
+  </article>
+</section>
+
+<section id="como-adoptar">
+<h2>Cómo adoptar</h2>
+<ol>
+<li><strong>Conoce a nuestros animales</strong>
+<p>
+Mira las fichas de perros y gatos en adopción y elige a quién quieres conocer. Si no lo tienes claro, te ayudamos a encontrar el compañero que mejor encaje con tu estilo de vida.</p>
+</li>
+<li><strong>Rellena el formulario</strong>
+<p>Cuéntanos quién eres, cómo es tu casa y qué animal te interesa. Así podemos valorar si la adopción es adecuada para ti y para él.</p>
+</li>
+<li><strong>Entrevista y visita</strong>
+<p>Te llamaremos para resolver dudas y concertar una visita para que os conozcáis en persona, sin compromiso.</p>
+</li>
+<li><strong>Periodo de adaptación</strong>
+<p>Si todo encaja, el animal irá a casa contigo durante unos días de prueba para comprobar que la convivencia funciona.</p>
+</li>
+<li><strong>Adopción definitiva</strong>
+<p>Firmamos el contrato de adopción y te entregamos su cartilla veterinaria, con vacunas y revisiones al día.</p>
+</li>
+<li><strong>Seguimiento</strong>
+<p>Durante las primeras semanas estaremos en contacto para ayudarte con la adaptación y resolver cualquier duda.</p>
+</li>
+</ol>
+</section>
+<section id="contacto">
+  <h2>Contacto</h2>
+  <p>¿Te has enamorado de alguno? Escríbenos y te contamos cómo conocerlo.</p>
+<form>
+<p>
+<label for="nombre">Tu nombre</label><br />
+<input id="nombre" name="nombre" type="text" required></p>
+<p>
+<label for="email">Tu correo electrónico</label><br />
+<input id="email" name="email" type="email" required>
+</p>
+<p>
+<label for="telefono">Tu teléfono</label><br />
+<input id="telefono" name="telefono" type="tel">
+</p>
+<p>
+<label for="animal">Animal que te interesa</label><br />
+<select id="animal" name="animal" required>
+<option value="">Elige uno</option>
+<option value="luna">Luna</option>
+<option value="simba">Simba</option>
+<option value="nala">Nala</option>
+<option value="milo">Milo</option>
+<option value="rocky">Rocky</option>
+<option value="kira">Kira</option>
+<option value="no-lo-se">Aún no lo sé, ayudadme a elegir</option>
+</select>
+</p>
+<p>
+<label for="mensaje">Cuéntanos un poco sobre ti y tu hogar</label><br />
+<textarea id="mensaje" name="mensaje" rows="5"></textarea>
+</p>
+<button type="submit">Quiero adoptar</button>
+</form>
+</section>
+</main>
+
+<footer>
+  <p><strong>Segundas Huellas</strong> · Málaga</p>
+  <p>Proyecto ficticio creado para practicar HTML.</p>
+  <p>© 2026 Yessica Ramos</p>
+</footer>
+</body>
+</html>
+
+
